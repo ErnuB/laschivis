@@ -61,7 +61,7 @@ export const menuItems = [
       "nombre": "La del Chavo",
       "descripcion": "Mix de verduras acompañado de pollo a la plancha, jamón, tocino gratinado con queso chihuahua y philadelphia.",
       "precio": 175,
-      "imagen": ""
+      "imagen": "/img/chavo.webp"
 }
     ]
   },
@@ -103,7 +103,7 @@ export const menuItems = [
       "nombre": "Güero Burger",
       "descripcion": "Camarón a la plancha con cebolla, pimiento, gratinado y philadelphia.",
       "precio": 155,
-      "imagen": ""
+      "imagen": "/img/wero.webp"
 }
     ]
   },
@@ -115,25 +115,25 @@ export const menuItems = [
       "nombre": "Tradicional",
       "descripcion": "Carne de res y queso americano.",
       "precio": 132,
-      "imagen": ""
+      "imagen": "/img/tradicional.webp"
 },
 {
       "nombre": "Suiza",
       "descripcion": "Carne de res, queso americano, manchego, queso fundido y jamón.",
       "precio": 146,
-      "imagen": ""
+      "imagen": "/img/suiza.webp"
 },
 {
       "nombre": "Konga",
       "descripcion": "Carne de res, queso americano, manchego, jamón y piña.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "/img/konga.webp"
 },
 {
       "nombre": "Pelona",
       "descripcion": "Carne de res, doble queso manchego, salchicha y jamón.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "/img/pelona.webp"
 },
 {
       "nombre": "La Azúl",
@@ -169,25 +169,25 @@ export const menuItems = [
       "nombre": "Choncho",
       "descripcion": "Combinación de carne asada, pimiento, cebolla asada, tocino, montada sobre carne molida, jamón, queso manchigo, americano y philadelphia.",
       "precio": 210,
-      "imagen": ""
+      "imagen": "/img/choncho.webp"
 },
 {
       "nombre": "Chalpatlahuatl",
       "descripcion": "Carne asada con tocino gratinado, coronado con una pechuga empanizada.",
       "precio": 210,
-      "imagen": ""
+      "imagen": "/img/chalpa.webp"
 },
 {
       "nombre": "Federala",
       "descripcion": "Combinación de carne asada, con pollo gratinado, coronado de carne molida, jamón y queso manchigo y americano.",
       "precio": 210,
-      "imagen": ""
+      "imagen": "/img/federala.webp"
 },
 {
       "nombre": "La Pinche Burger",
       "descripcion": "Doble carne molida, doble queso americano, cebolla asada, tocino y aderezo especial.",
       "precio": 210,
-      "imagen": ""
+      "imagen": "/img/pinche.webp"
 },
 {
       "nombre": "Mclee",
@@ -217,7 +217,7 @@ export const menuItems = [
       "nombre": "Pechugona",
       "descripcion": "Pechuga empanizada y doble queso manchego.",
       "precio": 142,
-      "imagen": ""
+      "imagen": "/img/pechugona.webp"
 },
 {
       "nombre": "Gringa",
@@ -235,13 +235,13 @@ export const menuItems = [
       "nombre": "Marielas Blue",
       "descripcion": "Pollo a la plancha, tocino, queso chihuahua, americano y philadelphia.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "/img/marielas.webp"
 },
 {
       "nombre": "Jc Wheels",
       "descripcion": "Combinación de chicken tenders y tocino gratinado de queso chihuahua, queso americano y philadelphia.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "/img/jc.webp"
 }
     ]
   },
@@ -265,7 +265,7 @@ export const menuItems = [
       "nombre": "Camel",
       "descripcion": "Carne asada, pimientos, cebolla asada, tocino, chihuahua y philadelphia.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "img/camel.webp"
 },
 {
       "nombre": "Miti",
@@ -289,7 +289,7 @@ export const menuItems = [
       "nombre": "Palazuelos",
       "descripcion": "Carne asada, tocino, gratinado de queso chihuahua, queso americano y philadelphia.",
       "precio": 156,
-      "imagen": ""
+      "imagen": "/img/palazuelos.webp"
 }
     ]
   },
@@ -301,13 +301,13 @@ export const menuItems = [
       "nombre": "Alitas",
       "descripcion": "",
       "precio": 179,
-      "imagen": ""
+      "imagen": "/img/alitas.webp"
 },
 {
       "nombre": "Boneless",
       "descripcion": "",
       "precio": 175,
-      "imagen": ""
+      "imagen": "/img/boneless.webp"
 }
     ]
   },
